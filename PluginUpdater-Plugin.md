@@ -1,8 +1,8 @@
-## Configuring PluginUpdater
+# Configuring PluginUpdater
 
 Adding new plugins is really easy! Each plugin requires the plugin name to be defined (this is case sensitive) and also the platform. Each platform will require different information, examples for each platform are shown below.
 
-### Modrinth
+## Modrinth
   
 ```yml
   PluginName:
@@ -17,7 +17,7 @@ Adding new plugins is really easy! Each plugin requires the plugin name to be de
   <img src="https://imgur.com/xWnjjud.png"/>
 </details>
 
-### Spigot
+## Spigot
 
 ```yml
   PluginName:
@@ -30,7 +30,7 @@ Adding new plugins is really easy! Each plugin requires the plugin name to be de
   <img src="https://i.imgur.com/ONpNxMz.png"/>
 </details>
 
-### Hangar
+## Hangar
 
 ```yml
   PluginName:
@@ -39,7 +39,7 @@ Adding new plugins is really easy! Each plugin requires the plugin name to be de
     hangar-project-slug: "FancyHolograms"
 ```
 
-### GitHub Releases
+## GitHub Releases
 
 ```yml
   PluginName:
@@ -50,7 +50,7 @@ Adding new plugins is really easy! Each plugin requires the plugin name to be de
 
 <br>
 
-## Adding support for PluginUpdater
+# Adding support for PluginUpdater
 Making your plugin appear in PluginUpdater is super easy, just add any of the following lines into your `plugin.yml` with the correct information for your plugin. For information regarding finding the ids, reference the [Configuring PluginUpdater](https://github.com/OakLoaf/PluginUpdater/blob/master/README.md#configuring-pluginupdater) section.
 
 ```yml
