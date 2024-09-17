@@ -5,5 +5,5 @@ There are a few main intended use cases for this project, documentation is outli
   - [Configuring PluginUpdater](https://github.com/OakLoaf/PluginUpdater/wiki/PluginUpdater-Plugin#configuring-pluginupdater)
   - [Adding support for PluginUpdater](https://github.com/OakLoaf/PluginUpdater/wiki/PluginUpdater-Plugin#adding-support-for-pluginupdater) (for Developers)
 - Shadeable API
-  - Creating a simple updater
-  - Downloading updates
+  - [Creating an updater](https://github.com/OakLoaf/PluginUpdater/wiki/Shadeable-API#creating-an-updater)
+  - [Downloading updates](https://github.com/OakLoaf/PluginUpdater/wiki/Shadeable-API#downloading-updates)
