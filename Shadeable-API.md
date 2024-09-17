@@ -1,7 +1,7 @@
 # Adding PluginUpdater to your project
 You can simply add PluginUpdater to your project by adding the below into your maven or gradle build file 
 
-![Version Number](https://repo.lushplugins.org/api/badge/latest/releases/org/lushplugins/pluginupdater/PluginUpdater-API?color=40c14a&name=Maven)
+![Version Number](https://repo.lushplugins.org/api/badge/latest/releases/org/lushplugins/pluginupdater/PluginUpdater-API?color=40c14a&name=Latest)
 
 <details open>
 <summary>Maven</summary>
