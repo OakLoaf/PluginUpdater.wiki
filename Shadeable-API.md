@@ -67,7 +67,7 @@ Updater updater = new Updater.Builder(plugin)
 ```
 
 # Downloading updates
-To download the latest version you can simply run `Updater#attemptDownload`, this returns a CompletableFuture<Boolean> where the result represents the download's success.
+To download the latest version you can simply run `Updater#attemptDownload`, this returns a CompletableFuture<Boolean> where the result represents the download's success. All updates will be downloaded to the [Bukkit update directory](https://bukkit.fandom.com/wiki/Installing_Plugins#Updating_Plugins) and will be applied by Bukkit upon the server restarting.
 
 An example that could be used in an update command would be:
 ```java
