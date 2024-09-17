@@ -5,5 +5,5 @@ There are a few main intended use cases for this project, documentation is outli
   - Configuring PluginUpdater
   - Adding support for PluginUpdater (for Developers)
 - Shadeable API
-  - Creating a simple Updater
+  - Creating a simple updater
   - Downloading updates
