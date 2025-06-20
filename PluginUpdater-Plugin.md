@@ -1,3 +1,28 @@
+# Commands
+
+## Checking for Updates
+| Command | Permission | Description |
+|:--- |:--- |:--- |
+| /updates | pluginupdater.checkupdates | View a list of colour coded plugins. Plugins marked with `*` have already been downloaded and will be applied on restart |
+| /updates list | pluginupdater.checkupdates | View a list of plugins with available updates with their version details |
+
+## Downloading Updates
+| Command | Permission | Description |
+|:--- |:--- |:--- |
+| /updater update <plugin> | pluginupdater.downloadupdates | Download a plugin's latest update |
+| /updater update all | pluginupdater.downloadupdates | Download all available minor updates |
+| /updater update all --force | pluginupdater.downloadupdates | Download all available updates, including major updates |
+
+## Other Commands
+| Command | Permission | Description |
+|:--- |:--- |:--- |
+| /updater reload | pluginupdater.reload | Reload the plugin |
+| /updater runchecks | pluginupdater.checkupdates | Run update checks for all registered plugins |
+| /updater unregisteredplugins | pluginupdater.unregisteredplugins | Get a list of plugins that are not registered in PluginUpdater |
+
+
+<br>
+
 # Configuring PluginUpdater
 
 Adding new plugins is really easy! Each plugin requires the plugin name to be defined (this is case sensitive) and also the platform. Each platform will require different information, examples for each platform are shown below.
