@@ -49,14 +49,14 @@ dependencies {
 Setting up an updater is incredibly easy and just requires using the `Updater.Builder` class. 
 For example, this is the code to setup a simple updater that will send notifications to players with the default `pluginupdater.notifications` permission:
 ```java
-Updater updater = new Updater.Builder(plugin)
+Updater updater = Updater.builder(plugin)
     .modrinth("djC8I9ui") // Updater platform(s)
     .build();
 ```
 
 Each updater can be configured more deeply and can also have multiple different platforms for fallback incase the first platform is unreachable. Everything about the updater is configurable from the check frequency to  
 ```java
-Updater updater = new Updater.Builder(plugin)
+Updater updater = Updater.builder(plugin)
     .modrinth("djC8I9ui") // Main platform
     .spigot("107545") // First fallback platform
     .checkSchedule(900) // The number of seconds between update checks
