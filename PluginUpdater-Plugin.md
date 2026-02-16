@@ -83,16 +83,38 @@ Version comparators allow for alternative ways of comparing versions for plugin 
 |:--- |:--- |:--- |
 | `build` | Build | A simple integer based comparison, a higher number refers to a newer build |
 | `cal-ver` | CalVer | https://calver.org/ |
-| `sem-ver` | SemVer | https://semver.org/ |
+| `sem-ver` _(default)_ | SemVer | https://semver.org/ |
 
-For example, if PluginUpdater used CalVer you could configure it like so:
+You can find configuration examples for each comparator type below:
+
+## SemVer
 ```yml
-PluginUpdater:
-  platform: modrinth
-  modrinth-project-id: "IBSpJfbm"
-  comparator:
-    type: cal-ver
-    date-format: "yyyy.MM.dd"
+  PluginName:
+    platform: modrinth
+    modrinth-project-id: "IBSpJfbm"
+    comparator:
+      type: build
+      pattern: "[.#-+]([0-9]+)$"
+```
+
+## CalVer
+```yml
+  PluginName:
+    platform: modrinth
+    modrinth-project-id: "IBSpJfbm"
+    comparator:
+      type: cal-ver
+      date-format: "yyyy.MM.dd"
+```
+
+## SemVer
+```yml
+  PluginName:
+    platform: modrinth
+    modrinth-project-id: "IBSpJfbm"
+    comparator:
+      type: sem-ver
+      pattern: "(\\d+(\\.\\d+)*)"
 ```
 
 <br>
