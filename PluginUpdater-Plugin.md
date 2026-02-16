@@ -35,8 +35,8 @@ Adding new plugins is really easy! Each plugin requires the plugin name to be de
     platform: modrinth
     # A project id is a plugin's identifier which can be found in the "Technical Information" section on the Modrinth plugin page, as shown here (The project slug can also be used)
     modrinth-project-id: "djC8I9ui"
-    # Some projects post all beta versions on Modrinth - disable this setting if you want to receive updates for all versions including beta versions
-    featured-only: true
+    # Some projects post all builds on Modrinth as beta or alpha - remove this option if you want to receive updates for all release channels
+    channels: release
 ```
 
 <details><summary><b>Finding the Project ID</b></summary>
