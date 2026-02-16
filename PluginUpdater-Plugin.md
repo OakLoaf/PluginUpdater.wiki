@@ -18,7 +18,7 @@
 |:--- |:--- |:--- |
 | /updater reload | pluginupdater.reload | Reload the plugin |
 | /updater runchecks | pluginupdater.checkupdates | Run update checks for all registered plugins |
-| /updater unregisteredplugins | pluginupdater.unregisteredplugins | Get a list of plugins that are not registered in PluginUpdater |
+| /updater list unregistered | pluginupdater.unregisteredplugins | Get a list of plugins that are not registered in PluginUpdater |
 
 
 <br>
