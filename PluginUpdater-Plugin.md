@@ -76,6 +76,27 @@ Adding new plugins is really easy! Each plugin requires the plugin name to be de
 
 <br>
 
+# Version Comparators
+Version comparators allow for alternative ways of comparing versions for plugin in addition to the default of [SemVer](https://semver.org/). The currently supported versioning types are:
+
+| Type | Name | Description |
+|:--- |:--- |:--- |
+| `build` | Build | A simple integer based comparison, a higher number refers to a newer build |
+| `cal-ver` | CalVer | https://calver.org/ |
+| `sem-ver` | SemVer | https://semver.org/ |
+
+For example, if PluginUpdater used CalVer you could configure it like so:
+```yml
+PluginUpdater:
+  platform: modrinth
+  modrinth-project-id: "IBSpJfbm"
+  comparator:
+    type: cal-ver
+    date-format: "yyyy.MM.dd"
+```
+
+<br>
+
 # Adding support for PluginUpdater
 Making your plugin appear in PluginUpdater is super easy, just add any of the following lines into your `plugin.yml` with the correct information for your plugin. For information regarding finding the ids, reference the [Configuring PluginUpdater](https://github.com/OakLoaf/PluginUpdater/blob/master/README.md#configuring-pluginupdater) section.
 
