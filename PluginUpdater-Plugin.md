@@ -81,13 +81,15 @@ Version comparators allow for alternative ways of comparing versions for plugin 
 
 | Type | Name | Description |
 |:--- |:--- |:--- |
-| `build` | Build | A simple integer based comparison, a higher number refers to a newer build |
+| `build` | Build Number | A simple integer based comparison, a higher number refers to a newer build |
 | `cal-ver` | CalVer | https://calver.org/ |
 | `sem-ver` _(default)_ | SemVer | https://semver.org/ |
 
 You can find configuration examples for each comparator type below:
 
-## SemVer
+<details><summary><b>Examples</b></summary>
+
+## Build Number
 ```yml
   PluginName:
     platform: modrinth
@@ -116,6 +118,7 @@ You can find configuration examples for each comparator type below:
       type: sem-ver
       pattern: "(\\d+(\\.\\d+)*)"
 ```
+</details>
 
 <br>
 
