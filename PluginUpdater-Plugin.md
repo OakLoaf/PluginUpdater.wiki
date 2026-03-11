@@ -71,7 +71,9 @@ Adding new plugins is really easy! Each plugin requires the plugin name to be de
   PluginName:
     platform: github
     # The GitHub repo should be formatted as 'Owner/Repo'
-    github-repo: "OakLoaf/LushRewards"
+    github-repo: "OakLoaf/PluginUpdater"
+    # An optional GitHub token for accessing private repositories (Please use with caution)
+    token: "GITHUB_TOKEN"
 ```
 
 <br>
