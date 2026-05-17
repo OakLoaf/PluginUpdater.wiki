@@ -9,9 +9,9 @@
 ## Downloading Updates
 | Command | Permission | Description |
 |:--- |:--- |:--- |
-| /updater update <plugin> | pluginupdater.downloadupdates | Download a plugin's latest update |
-| /updater update $<source> | pluginupdater.downloadupdates | Download updates for plugins with the specified source (eg. modrinth or hangar) |
-| /updater update #<tag> | pluginupdater.downloadupdates | Download updates for plugins labelled with the specified tag |
+| /updater update [plugin] | pluginupdater.downloadupdates | Download a plugin's latest update |
+| /updater update $[source] | pluginupdater.downloadupdates | Download updates for plugins with the specified source (eg. modrinth or hangar) |
+| /updater update #[tag] | pluginupdater.downloadupdates | Download updates for plugins labelled with the specified tag |
 | /updater update all | pluginupdater.downloadupdates | Download all available minor updates |
 | /updater update all --force | pluginupdater.downloadupdates | Download all available updates, including major updates |
 
@@ -19,7 +19,7 @@
 | Command | Permission | Description |
 |:--- |:--- |:--- |
 | /updater reload | pluginupdater.reload | Reload the plugin |
-| /updater check <plugin> | pluginupdater.checkupdates | Run update checks for a specific plugin |
+| /updater check [plugin] | pluginupdater.checkupdates | Run update checks for a specific plugin |
 | /updater check all | pluginupdater.checkupdates | Run update checks for all registered plugins |
 | /updater list unregistered | pluginupdater.unregisteredplugins | Get a list of plugins that are not registered in PluginUpdater |
 
