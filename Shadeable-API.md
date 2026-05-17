@@ -1,5 +1,5 @@
 # Adding PluginUpdater to your project
-You can simply add PluginUpdater to your project by adding the below into your maven or gradle build file 
+You can simply add PluginUpdater to your project by adding the below into your maven or gradle build file, make sure to replace `PLATFORM` with the platform your project is targetting
 
 ![Version Number](https://repo.lushplugins.org/api/badge/latest/releases/org/lushplugins/pluginupdater/PluginUpdater-API?color=40c14a&name=Latest)
 
@@ -23,6 +23,11 @@ You can simply add PluginUpdater to your project by adding the below into your m
         <artifactId>updater.common-api</artifactId>
         <version>3.0.0</version>
     </dependency>
+    <dependency>
+        <groupId>org.lushplugins.pluginupdater</groupId>
+        <artifactId>updater.PLATFORM-api</artifactId>
+        <version>3.0.0</version>
+    </dependency>
 </dependencies>
 ```
 </details>
@@ -40,7 +45,8 @@ repositories {
 **Artifact:**
 ```gradle
 dependencies {
-    compileOnly "org.lushplugins.pluginupdater:updater.common-api:3.0.0"
+    implementation "org.lushplugins.pluginupdater:updater.common-api:3.0.0"
+    implementation "org.lushplugins.pluginupdater:updater.PLATFORM-api:3.0.0"
 }
 ```
 </details>
