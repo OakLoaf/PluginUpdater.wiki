@@ -10,6 +10,8 @@
 | Command | Permission | Description |
 |:--- |:--- |:--- |
 | /updater update <plugin> | pluginupdater.downloadupdates | Download a plugin's latest update |
+| /updater update $<source> | pluginupdater.downloadupdates | Download updates for plugins with the specified source (eg. modrinth or hangar) |
+| /updater update #<tag> | pluginupdater.downloadupdates | Download updates for plugins labelled with the specified tag |
 | /updater update all | pluginupdater.downloadupdates | Download all available minor updates |
 | /updater update all --force | pluginupdater.downloadupdates | Download all available updates, including major updates |
 
@@ -32,7 +34,7 @@ Adding new plugins is really easy! Each plugin requires the plugin name to be de
   
 ```yml
   PluginName:
-    platform: modrinth
+    source: modrinth
     # A project id is a plugin's identifier which can be found in the "Technical Information" section on the Modrinth plugin page, as shown here (The project slug can also be used)
     modrinth-project-id: "djC8I9ui"
     # Some projects post all builds on Modrinth as beta or alpha - remove this option if you want to receive updates for all release channels
@@ -47,7 +49,7 @@ Adding new plugins is really easy! Each plugin requires the plugin name to be de
 
 ```yml
   PluginName:
-    platform: spigot
+    source: spigot
     # A resource id is a plugin's identifier which can be found at the end of the page's url
     spigot-resource-id: 107545
 ```
@@ -60,7 +62,7 @@ Adding new plugins is really easy! Each plugin requires the plugin name to be de
 
 ```yml
   PluginName:
-    platform: hangar
+    source: hangar
     # A project slug is a plugin's identifier which can be found at the end of the page's url
     hangar-project-slug: "FancyHolograms"
 ```
@@ -69,7 +71,7 @@ Adding new plugins is really easy! Each plugin requires the plugin name to be de
 
 ```yml
   PluginName:
-    platform: github
+    source: github
     # The GitHub repo should be formatted as 'Owner/Repo'
     github-repo: "OakLoaf/PluginUpdater"
     # An optional GitHub token for accessing private repositories (Please use with caution)
