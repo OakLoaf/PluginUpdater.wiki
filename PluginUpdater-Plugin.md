@@ -28,7 +28,7 @@
 
 # Configuring PluginUpdater
 
-Adding new plugins is really easy! Each plugin requires the plugin name to be defined (this is case sensitive) and also the platform. Each platform will require different information, examples for each platform are shown below.
+Adding new plugins is really easy! Each plugin requires the plugin name to be defined (this is case sensitive) and also the source to check/download updates from. Each source will require different information, examples for the default sources are shown below.
 
 ## Modrinth
   
