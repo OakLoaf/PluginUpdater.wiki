@@ -1,0 +1,1 @@
+**You are viewing the legacy wiki, if you are using PluginUpdater v2 consider updating to the latest version.**
