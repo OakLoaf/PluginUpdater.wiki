@@ -1,1 +1,0 @@
-PluginUpdater v2 (Legacy)
