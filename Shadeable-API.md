@@ -1,5 +1,5 @@
 # Adding PluginUpdater to your project
-You can simply add PluginUpdater to your project by adding the below into your maven or gradle build file, make sure to replace `PLATFORM` with the platform your project is targetting
+You can simply add PluginUpdater to your project by adding the below into your maven or gradle build file, make sure to replace `PLATFORM` with the [platform](https://github.com/OakLoaf/PluginUpdater/wiki/Platforms) your project is targetting
 
 ![Version Number](https://repo.lushplugins.org/api/badge/latest/releases/org/lushplugins/pluginupdater/PluginUpdater-API?color=40c14a&name=Latest)
 
