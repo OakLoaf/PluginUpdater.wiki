@@ -1,4 +1,3 @@
-# Platforms
 PluginUpdater currently supports the following platforms:
 - `paper` - Supports [PaperMC](https://papermc.io/software/paper/) and forks
 - `velocity` - Supports [VelocityMC](https://papermc.io/software/velocity/) and forks _(Note that Velocity support requires https://github.com/PaperMC/Velocity/pull/1736 to function)_
