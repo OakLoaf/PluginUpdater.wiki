@@ -20,8 +20,8 @@ You can simply add PluginUpdater to your project by adding the below into your m
 <dependencies>
     <dependency>
         <groupId>org.lushplugins.pluginupdater</groupId>
-        <artifactId>PluginUpdater-API</artifactId>
-        <version>2.0.0</version>
+        <artifactId>updater.common-api</artifactId>
+        <version>3.0.0</version>
     </dependency>
 </dependencies>
 ```
@@ -40,25 +40,26 @@ repositories {
 **Artifact:**
 ```gradle
 dependencies {
-    compileOnly "org.lushplugins.pluginupdater:PluginUpdater-API:1.0.0"
+    compileOnly "org.lushplugins.pluginupdater:updater.common-api:3.0.0"
 }
 ```
 </details>
 
 # Creating an updater
-Setting up an updater is incredibly easy and just requires using the `Updater.Builder` class. 
-For example, this is the code to setup a simple updater that will send notifications to players with the default `pluginupdater.notifications` permission:
+Setting up an updater is incredibly easy and just requires creating an `Updater.Builder`. Each platform has it's own implementation for creating this. For Paper use `PaperUpdater.builder(plugin)` for Velocity use `VelocityUpdater.builder(server, plugin, logger)`
+
+For example, this is the code to setup a simple updater that will send notifications to players with the default `pluginupdater.notifications` permission on Paper:
 ```java
-Updater updater = Updater.builder(plugin)
-    .modrinth("djC8I9ui") // Updater platform(s)
+Updater updater = PaperUpdater.builder(plugin)
+    .modrinth("djC8I9ui") // Updater source(s)
     .build();
 ```
 
-Each updater can be configured more deeply and can also have multiple different platforms for fallback incase the first platform is unreachable. Everything about the updater is configurable from the check frequency to  
+Each updater can be configured more deeply and can also have multiple different sources for fallback incase the first source is unreachable. Everything about the updater is configurable from the check frequency to  
 ```java
-Updater updater = Updater.builder(plugin)
-    .modrinth("djC8I9ui") // Main platform
-    .spigot("107545") // First fallback platform
+Updater updater = PaperUpdater.builder(plugin)
+    .modrinth("djC8I9ui") // Main source
+    .spigot("107545") // First fallback source
     .checkSchedule(900) // The number of seconds between update checks
     .notify(true) // Whether notifications should be sent
     .notificationPermission("pluginupdater.notifications") // Permission required to receive update notifications
@@ -67,9 +68,9 @@ Updater updater = Updater.builder(plugin)
 ```
 
 # Downloading updates
-To download the latest version you can simply run `Updater#attemptDownload`, this returns a CompletableFuture<Boolean> where the result represents the download's success. All updates will be downloaded to the [Bukkit update directory](https://bukkit.fandom.com/wiki/Installing_Plugins#Updating_Plugins) and will be applied by Bukkit upon the server restarting.
+To download the latest version you can simply run `Updater#attemptDownload`, this returns a CompletableFuture<Boolean> where the result represents the download's success. All updates will be downloaded to the platform's update directory which will be handled by the platform, this is usually handled when the server restarts.
 
-An example that could be used in an update command would be:
+An example implementation for in an update command would be:
 ```java
 if (updater.isAlreadyDownloaded() || !updater.isUpdateAvailable()) {
     sender.sendMessage("It looks like there is no new update available!");
