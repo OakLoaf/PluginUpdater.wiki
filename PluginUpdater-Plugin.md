@@ -18,7 +18,7 @@
 ## Other Commands
 | Command | Permission | Description |
 |:--- |:--- |:--- |
-| /updater reload | pluginupdater.reload | Reload the plugin |
+| /updater reload --skip-check | pluginupdater.reload | Reload the plugin |
 | /updater check [plugin] | pluginupdater.checkupdates | Run update checks for a specific plugin |
 | /updater check all | pluginupdater.checkupdates | Run update checks for all registered plugins |
 | /updater list unregistered | pluginupdater.unregisteredplugins | Get a list of plugins that are not registered in PluginUpdater |
@@ -45,6 +45,32 @@ Adding new plugins is really easy! Each plugin requires the plugin name to be de
   <img src="https://imgur.com/xWnjjud.png"/>
 </details>
 
+## GitHub Releases
+
+```yml
+  PluginName:
+    source: github
+    # The GitHub repo should be formatted as 'Owner/Repo'
+    github-repo: "OakLoaf/PluginUpdater"
+    # An optional GitHub token for accessing private repositories (Please use with caution)
+    token: "GITHUB_TOKEN"
+    # An optional asset name format to look for a specific asset
+    asset-name: ""
+```
+
+## Jenkins
+
+```yml
+  PluginName:
+    source: jenkins
+    # The url of the Jenkins page
+    url: "https://ci.jenkins.io"
+    # The job Jenkins name
+    job: "Jenkins"
+    # An optional artifact name format to look for a specific artifact
+    artifact-name: ""
+```
+
 ## Spigot
 
 ```yml
@@ -67,15 +93,13 @@ Adding new plugins is really easy! Each plugin requires the plugin name to be de
     hangar-project-slug: "FancyHolograms"
 ```
 
-## GitHub Releases
+## Geyser
 
 ```yml
   PluginName:
-    source: github
-    # The GitHub repo should be formatted as 'Owner/Repo'
-    github-repo: "OakLoaf/PluginUpdater"
-    # An optional GitHub token for accessing private repositories (Please use with caution)
-    token: "GITHUB_TOKEN"
+    source: geyser
+    # The project name as listed on the Geyser webpage
+    project-name: "floodgate"
 ```
 
 <br>
@@ -109,7 +133,6 @@ You can find configuration examples for each comparator type below:
     modrinth-project-id: "IBSpJfbm"
     comparator:
       type: sem-ver
-      pattern: "(\\d+(\\.\\d+)*)"
 ```
 </details>
 
