@@ -29,12 +29,12 @@ You can simply add PluginUpdater to your project by adding the below into your m
     <dependency>
         <groupId>org.lushplugins.pluginupdater</groupId>
         <artifactId>updater.common-api</artifactId>
-        <version>3.0.0</version>
+        <version>4.0.0</version>
     </dependency>
     <dependency>
         <groupId>org.lushplugins.pluginupdater</groupId>
         <artifactId>updater.PLATFORM-api</artifactId>
-        <version>3.0.0</version>
+        <version>4.0.0</version>
     </dependency>
 </dependencies>
 ```
@@ -53,8 +53,8 @@ repositories {
 **Artifact:**
 ```gradle
 dependencies {
-    implementation "org.lushplugins.pluginupdater:updater.common-api:3.0.0"
-    implementation "org.lushplugins.pluginupdater:updater.PLATFORM-api:3.0.0"
+    implementation "org.lushplugins.pluginupdater:updater.common-api:4.0.0"
+    implementation "org.lushplugins.pluginupdater:updater.PLATFORM-api:4.0.0"
 }
 ```
 </details>
@@ -65,15 +65,21 @@ Setting up an updater is incredibly easy and just requires creating an `Updater.
 For example, this is the code to setup a simple updater that will send notifications to players with the default `pluginupdater.notifications` permission on Paper:
 ```java
 Updater updater = PaperUpdater.builder(plugin)
-    .modrinth("djC8I9ui") // Updater source(s)
+    // Updater source(s)
+    .modrinth(modrinth -> modrinth
+        .projectId("djC8I9ui"))
     .build();
 ```
 
 Each updater can be configured more deeply and can also have multiple different sources for fallback incase the first source is unreachable. Everything about the updater is configurable from the check frequency to  
 ```java
 Updater updater = PaperUpdater.builder(plugin)
-    .modrinth("djC8I9ui") // Main source
-    .spigot("107545") // First fallback source
+    // Main source
+    .modrinth(modrinth -> modrinth
+        .projectId("djC8I9ui"))
+    // First fallback source
+    .spigot(spigot -> spigot
+        .resourceId("107545"))
     .checkSchedule(900) // The number of seconds between update checks
     .notify(true) // Whether notifications should be sent
     .notificationPermission("pluginupdater.notifications") // Permission required to receive update notifications
