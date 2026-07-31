@@ -7,4 +7,5 @@ There are some properties that affect the way in which the CLI should be ran
 - `server-version` - The server version you are targeting, this is platform specific, for paper this should be the Minecraft version and for Velocity it should be the velocity version. 
 
 Using system properties is simple, you can use them when running the jar like so:
+
 `java -Dplatform=velocity -Dserver-version=4.1.0 -jar PluginUpdater-cli-4.3.0.jar`
