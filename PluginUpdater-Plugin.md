@@ -22,6 +22,7 @@
 | /updater check [plugin] | pluginupdater.checkupdates | Run update checks for a specific plugin |
 | /updater check all | pluginupdater.checkupdates | Run update checks for all registered plugins |
 | /updater list unregistered | pluginupdater.unregisteredplugins | Get a list of plugins that are not registered in PluginUpdater |
+| /updater list disabled | pluginupdater.disabledplugins | Get a list of plugins that are marked as disabled in PluginUpdater |
 
 
 <br>
